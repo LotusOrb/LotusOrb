@@ -1,4 +1,4 @@
-### Randa Syafridamara
+### Randa
 
 Quick Facts:
 - 👨‍💻 Freelance Software Engineer
